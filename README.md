@@ -22,7 +22,7 @@ allows.
 
 Play it: `node serve.ts`, then open http://localhost:8080.
 
-[![Competition](https://make.fun/badge/best-gardening-game-20261201-2200/competition.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/musemosmouses/bloomhaven-v3/rank.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
-[![Reward](https://make.fun/badge/best-gardening-game-20261201-2200/musemosmouses/bloomhaven-v3/reward.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/musemosmouses/bloomhaven-v3/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/musemosmouses/bloomhaven-v3/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
